@@ -11,6 +11,23 @@ reportada por prensa, un asesor IA de alertas (Claude) y una **estimación
 gruesa, no calibrada**, de zona inundable simulable a mano o por lluvia.
 **No es una herramienta validada para decisiones de evacuación.**
 
+## Vista rápida
+
+**Simulación 2D de crecida sobre la cuenca** (panel de control + capas
+hídricas sobre imagen satelital):
+
+![Simulación 2D](docs/assets/demo-simulacion-2d.gif)
+
+**Corte de terreno 3D con nivel de inundación** (DEM real, muestra el
+porcentaje de área inundable local y el estado — Normal / Alerta):
+
+![Corte de terreno 3D](docs/assets/demo-corte-terreno-3d.gif)
+
+**Visualización del río crecido sobre el terreno 3D** (sube el nivel de
+agua y se ve cómo cubre el cauce):
+
+![Río crecido](docs/assets/demo-rio-crecido.gif)
+
 ## Ampliación regional (2026-07-20)
 
 Hecha durante el temporal real de julio 2026 (estado de catástrofe decretado
